@@ -1,0 +1,109 @@
+header {
+    font-family: 'Lobster', sans-serif;
+    background-color: #a5e2d5;
+    padding: 10px;
+    text-align: center;
+}
+
+.logo img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px; 
+    object-fit: cover;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #312f99;
+
+}
+
+.contact-section {
+    font-family: 'Lobster', sans-serif;
+    padding: 40px 20px;
+    background-color: #e6f3f2;
+    max-width: 800px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-section h1 {
+    font-family: 'Lobster', sans-serif;
+    text-align: center;
+    color: #312f99;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #c3f7f7;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+form label {
+    font-weight: bold;
+    color: #333;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    width: fit-content;
+    padding: 10px 20px;
+    background-color: #00d6a8;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #312f99 ;
+}
+
+footer {
+    font-family: 'Lobster', sans-serif;
+    background-color: #a5e2d5;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}

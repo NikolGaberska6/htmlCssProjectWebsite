@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Продукти | Nicole's clothes</title>
+    <link rel="stylesheet" href="products.css">
+    <script src="products.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <div class="header">
+            <div class="logo">
+                <img src="img/logo.jpg">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Начало</a></li>
+                    <li><a href="info.html">Инфо</a></li>
+                    <li><a href="gallery.html">Галерия</a></li>
+                    <li><a href="products.html">Продукти</a></li>
+                    <li><a href="contact.html">Контакт</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="img/img1.jpg">
+                    <h3>Мъжко горнище</h3>
+                    <p>Елегантна пролетна колекция-мъжко облекло</p>
+                    <p class="more-description" style="display: none;"> Размери: S, M, L, XL, 2XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Мъжко горнище')">Купи</button>
+
+                </div>
+
+                <div class="product-card">
+                    <img src="img/img2.jpg">
+                    <h3>Комплект бяла дамска риза с черни дънки</h3>
+                    <p>Елегантна пролетна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;">Размери риза: S, M, L, XL, 2XL <br>
+                    Размери дънки: 34, 35, 36, 37, 38
+                    </p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Комплект бяла дамска риза с черни дънки')">Купи</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/img3.jpg">
+                    <h3>Мъжка риза с къв ръкав</h3>
+                    <p>Елегантна пролетна колекция-мъжко облекло</p>
+                    <p class="more-description" style="display: none;">Размери: S, M, L, XL, 2XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Мъжка риза с къв ръкав')">Купи</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/img4.jpg">
+                    <h3>Мъжки суичър с качулка</h3>
+                    <p>Елегантна пролетна колекция-мъжко облекло</p>
+                    <p class="more-description" style="display: none;">Размери: M, L, XL, 2XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Мъжки суичър с качулка')">Купи</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/img5.jpg">
+                    <h3>Дамска черна риза, сатенен ръкав</h3>
+                    <p>Елегантна пролетна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: S, M, L,</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Дамска черна риза, сатенен ръкав')">Купи</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/img6.jpg">
+                    <h3>Комплект бял пуловер с черен клин</h3>
+                    <p>Елегантна есенна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;">Размери пуловер: S, M, L, XL, <br>
+                        Размери клин: 34, 35, 36, 37, 38 </p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Комплект бял пуловер с черен клин')">Купи</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/img7.jpg">
+                    <h3>Дамско кожено яке</h3>
+                    <p>Елегантна пролетна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: S, M, L, XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Дамско кожено яке')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img8.jpeg">
+                    <h3>Дамско яке с пух</h3>
+                    <p>Елегантна зимна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: M, L, XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Дамско яке с пух')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/im9.jpg">
+                    <h3>Дамска oversized тениска</h3>
+                    <p>Елегантна лятна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: XS, S, M, L, XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Дамска oversized тениска')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img10.jpg">
+                    <h3>Официални мъжки панталони</h3>
+                    <p>Елегантна есенна колекция-мъжко облекло</p>
+                    <p class="more-description" style="display: none;">Размери: 35, 36, 37, 38, 39, 40</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Официални мъжки панталони')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img11.jpeg">
+                    <h3>Мъжко худи</h3>
+                    <p>Елегантна есенна колекция-мъжко облекло</p>
+                    <p class="more-description" style="display: none;">Размери: XS, S, M, L, XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Мъжко худи')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img12.jpg">
+                    <h3>Детски комплект за момченце</h3>
+                    <p>Елегантна зимна колекция-детско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: 5/6 години,7/8 години</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Детски комплект за момченце')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img13.jpg">
+                    <h3>Детски комплект за момченце</h3>
+                    <p>Елегантна зимна колекция-детско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: 5/6 години, 6/7 години, 7/8 години</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Детски комплект за момченце')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img15.jpg">
+                    <h3>Рокля за момиченце</h3>
+                    <p>Елегантна лятна колекция-детско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: 5/6 години, 6/7 години</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Рокля за момиченце')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img16.jpg">
+                    <h3>Nike спортен екип за момченце</h3>
+                    <p>>Елегантна есенна колекция-детско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: 6/7 години, 7/8 години, 8/9 годинки, 9/10 годинки</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Nike спортен екип за момченце')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img17.jpg">
+                    <h3>Дамска риза</h3>
+                    <p>Елегантна пролетна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: M, L, XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Дамска риза')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img18.jpg">
+                    <h3>Комплект риза с топ</h3>
+                    <p>Елегантна лятна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;"> Размери риза: S, M, L, XL <br> 
+                        Размери топ: XS, S, M</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Комплект риза с топ')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img19.jpg">
+                    <h3>Дънково дамско яке</h3>
+                    <p>Елегантна пролетна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;"> Размери: S, L, XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Дънково дамско яке')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img20.jpg">
+                    <h3>Вечерна рокля</h3>
+                    <p>Елегантна лятна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: XS, S, M, L, XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Вечерна рокля')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img14.jpg">
+                    <h3>Детски комплект за момиченце</h3>
+                    <p>Елегантна лятна колекция-детско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: 5/6 години, 6/7 години, 7/8 години</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Детски комплект за момиченце')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img21.jpg">
+                    <h3>Комплект мъжка риза с вратовръзка</h3>
+                    <p>Елегантна есенна колекция-мъжко облекло</p>
+                    <p class="more-description" style="display: none;">Размери риза: M, L, XL, 2XL</p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Комплект мъжка риза с вратовръзка')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img22.jpg">
+                    <h3>Дамска блуза със щампа</h3>
+                    <p>Елегантна есенна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: XS, S,  M, L, XL, </p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Дамска блуза със щампа')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img23.jpg">
+                    <h3>Nike мъжки комплект</h3>
+                    <p>Елегантна есенна колекция-мъжко облекло</p>
+                    <p class="more-description" style="display: none;">Размери: S, L, XL, </p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Nike мъжки комплект')">Купи</button>
+                </div>
+                <div class="product-card">
+                    <img src="img/img24.jpg">
+                    <h3>Дамска кожена пола</h3>
+                    <p>Елегантна лятна колекция-дамско облекло</p>
+                    <p class="more-description" style="display: none;">Размери: XS, S, M, L </p>
+                    <button onclick="toggleDescription(this)">Виж още</button>
+                    <button class="buy-btn" onclick="buyProduct('Дамска кожена пола')">Купи</button>
+                </div>
+
+
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        &copy; 2025 Nicole's clothes. Всички права запазени.
+    </footer>
+
+
+</body>
+
+</html>

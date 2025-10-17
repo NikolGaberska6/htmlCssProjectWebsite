@@ -1,0 +1,84 @@
+header {
+    font-family: 'Lobster', sans-serif;
+    background-color: #a5e2d5;
+    padding: 10px;
+    text-align: center;
+}
+    
+.logo img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px; 
+    object-fit: cover;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #312f99;
+}
+
+.gallery-section {
+    background-color: #e6f3f2;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.gallery-section h1 {
+    font-family: 'Lobster', sans-serif;
+    font-size: 36px;
+    color: #312f99;
+    margin-bottom: 30px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+footer {
+    font-family: 'Lobster', sans-serif;
+    background-color: #a5e2d5;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}
